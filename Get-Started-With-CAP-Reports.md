@@ -9,5 +9,5 @@ There are a few assumptions made about themes.
 
 We also run some helper filters on all available post types...
 
-1. cap_report_helper_oembed_filter() runs on oembed_result. This wraps all oembeds in <figure class="oembed"/> it also has a data-attr with data-src with the oembed source url. It's useful and you can use it in your theme.
-2. cap_report_image_strip_p_tag() runs on the_content. This strips paragraph tags around images. 
+1. **cap_report_helper_oembed_filter()** runs on **oembed_result**. This wraps all oembeds in <figure class="oembed"/> it also has a data-attr with data-src with the oembed source url. It's useful and you can use it in your theme.
+2. **cap_report_image_strip_p_tag()** runs on **the_content**. This strips paragraph tags around images. 
