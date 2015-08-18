@@ -1,0 +1,3 @@
+Add the following to your theme's functions.php if you have CSS that adds support for additional styling of reports...
+
+    add_theme_support('cap-reports');
